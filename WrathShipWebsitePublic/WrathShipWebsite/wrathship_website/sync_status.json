@@ -1,0 +1,18 @@
+{
+  "state": "finished",
+  "phase": "Complete",
+  "progress": 100,
+  "message": "Sync complete: 4 new, 11 updated, 15 found.",
+  "selected_sites": [
+    "Target"
+  ],
+  "sync_days": 7,
+  "emails_checked": 15,
+  "orders_found": 15,
+  "new_orders": 4,
+  "updated_orders": 11,
+  "errors": [],
+  "started_at": "2026-06-15T17:44:49",
+  "updated_at": "2026-06-15T17:44:58",
+  "finished_at": "2026-06-15T17:44:58"
+}
